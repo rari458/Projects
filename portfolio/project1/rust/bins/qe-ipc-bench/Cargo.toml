@@ -1,0 +1,8 @@
+[package]
+name = "qe-ipc-bench"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+libc = "0.2"
+qe-ipc = { path = "../../crates/qe-ipc" }

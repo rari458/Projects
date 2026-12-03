@@ -1,0 +1,7 @@
+[package]
+name = "qe-router-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+qe-router = { path = "../../crates/qe-router" }

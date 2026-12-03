@@ -1,0 +1,8 @@
+[package]
+name = "qe-replayer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+qe-ipc = { path = "../../crates/qe-ipc" }
+libc = "0.2"

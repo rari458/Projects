@@ -1,0 +1,23 @@
+# Build outputs
+/build/
+/target/
+
+# Python environments & caches
+/venv/
+/.venv/
+/.pytest_cache/
+__pycache__/
+*.py[cod]
+*.so
+
+#Generated tapes & profiliing artifacts
+*.bin
+dhat.out
+callgrind.out.*
+massif.out.*
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store

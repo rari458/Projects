@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "rust/crates/qe-ipc",
+    # Phase 1 bench (uncomment once Cargo.toml is added):
+    "rust/bins/qe-ipc-bench",
+    # Phase 3 (uncomment when implemented):
+    "rust/crates/qe-router",
+    "rust/bins/qe-replayer",
+    "rust/bins/qe-router-cli",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
